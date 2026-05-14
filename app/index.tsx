@@ -1,19 +1,19 @@
 import { Redirect } from 'expo-router';
 import { useAppSelector } from '@/hooks/redux';
+import { ROUTES } from '@/constants/routes';
 
 /**
- * Root index — redirects based on auth state.
- * Authenticated  → /home
- * Unauthenticated → /(auth)/login
+ * Root entry point.
+ * Redirects to home if already logged in, otherwise to login screen.
  */
-export default function IndexPage() {
+export default function Index() {
   const isAuthenticated = useAppSelector(
     (state) => state.auth.isAuthenticated
   );
 
   if (isAuthenticated) {
-    return <Redirect href="/home" />;
+    return <Redirect href={ROUTES.HOME} />;
   }
 
-  return <Redirect href="/(auth)/login" />;
+  return <Redirect href={ROUTES.LOGIN} />;
 }

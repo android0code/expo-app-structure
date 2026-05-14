@@ -3,7 +3,7 @@ import { View, Text, StyleSheet } from 'react-native';
 
 import { DrawerProvider } from '@/components/DrawerContext';
 import { DrawerOverlay } from '@/components';
-import { useTheme } from '../../context/ThemeContext';
+import { useTheme } from '@/context/ThemeContext';
 
 // ─── Custom Tab Icon ──────────────────────────────────────────────────────────
 

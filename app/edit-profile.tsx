@@ -12,7 +12,7 @@ import {
 import { router } from 'expo-router';
 
 import { useAppDispatch, useAppSelector } from '@/hooks/redux';
-import { useTheme } from '../context/ThemeContext';
+import { useTheme } from '@/context/ThemeContext';
 import { AppInput, AppButton } from '@/components';
 
 export default function EditProfileScreen() {

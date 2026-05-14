@@ -10,9 +10,9 @@ import {
 
 import { useAppSelector } from '@/hooks/redux';
 import { useDrawer } from '@/components/DrawerContext';
-import { useTheme } from '../../context/ThemeContext';
-import { useAppContext } from '../../context/AppContext';
-import { StatCard, ActivityItem } from '../../components/cards';
+import { useTheme } from '@/context/ThemeContext';
+import { useAppContext } from '@/context/AppContext';
+import { StatCard, ActivityItem } from '@/components/cards';
 
 
 

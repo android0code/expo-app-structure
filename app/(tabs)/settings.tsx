@@ -12,7 +12,7 @@ import { router } from 'expo-router';
 import { useAppDispatch, useAppSelector } from '@/hooks/redux';
 import { logout } from '@/store/authSlice';
 import { useDrawer } from '@/components/DrawerContext';
-import { useTheme } from '../../context/ThemeContext';
+import { useTheme } from '@/context/ThemeContext';
 
 // ─── Setting Row ──────────────────────────────────────────────────────────────
 
